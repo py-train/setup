@@ -1,0 +1,39 @@
+# Core orchestration / agent frameworks
+langchain
+langchain-community
+langchain-text-splitters
+langchain-classic
+langgraph
+crewai
+crewai-tools
+
+# Vector store / RAG document handling
+chromadb
+pypdf
+
+# Model/provider integrations
+langchain-openai
+openai
+
+# Embeddings / tokenization
+tiktoken
+
+# Config and notebook-friendly workflow
+python-dotenv
+jupyter
+ipykernel
+
+# Common data utilities for training labs
+pandas
+numpy
+
+# API / app demos
+fastapi
+uvicorn
+
+# Validation / schemas
+pydantic
+
+# Search and other tools
+ddgs
+duckduckgo-search
