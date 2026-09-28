@@ -10,6 +10,8 @@ crewai-tools
 # Vector store / RAG document handling
 chromadb
 pypdf
+fonttools
+langchain-chroma
 
 # Model/provider integrations
 langchain-openai
@@ -30,6 +32,7 @@ numpy
 # API / app demos
 fastapi
 uvicorn
+gradio
 
 # Validation / schemas
 pydantic
